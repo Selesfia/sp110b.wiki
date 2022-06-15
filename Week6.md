@@ -37,3 +37,6 @@ oword: 128 bits
 ## Addressing Modes
 
 All take the form T ptr [expr], where T is some data type (see the preceding Data Types section) and expr is some expression involving constants and registers. The notation for most modes can be deduced without much difficulty. For example, BYTE PTR [esi+edx*8+3] means "take the value of the esi register, add to it eight times the value of the edx register, add three, then access the byte at the resulting address."
+
+Reference :
+> https://docs.microsoft.com/en-us/windows-hardware/drivers/debugger/x86-architecture
