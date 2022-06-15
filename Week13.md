@@ -15,4 +15,6 @@ Hello World
 
 ``` gcc -save-temps main.c```
 
+[Test.s](https://github.com/Selesfia/sp110b/blob/master/Test.s)
+
 ![](https://github.com/Selesfia/sp110b/blob/master/21.png)
