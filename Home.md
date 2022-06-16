@@ -1,3 +1,8 @@
+Exercise
+* [Exercise 1](https://github.com/Selesfia/sp110b/wiki/HW1)
+* [Exercise 2](https://github.com/Selesfia/sp110b/wiki/HW2)
+* [Exercise 3](https://github.com/Selesfia/sp110b/wiki/HW3)
+
 Midterm
 * [Report](https://github.com/Selesfia/sp110b/wiki/Midterm-Report-(Ruby))
 
