@@ -21,7 +21,7 @@ int main() {
   memcpy(memory, code, 4);
   fn f = (fn) memory;
 
-  printf("plus3(5) = %d\n", (*f)(5));
+  printf("plus3(1) = %d\n", (*f)(5));
   munmap(f, 4096);
   return 0;
 }
